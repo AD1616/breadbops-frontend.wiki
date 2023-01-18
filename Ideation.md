@@ -25,5 +25,3 @@ Color Scheme:
 <br>
 
 Scrumboard: https://github.com/users/AD1616/projects/5
-
-<img width="1470" alt="image" src="https://user-images.githubusercontent.com/44128572/213279322-2c10c95d-6d51-4ba5-a3b3-4d0e92204313.png">
