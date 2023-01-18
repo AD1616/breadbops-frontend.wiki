@@ -1,4 +1,8 @@
 Welcome to the breadbops wiki!
 
 
-Team Agile Mantra:
+Our Agile Manifesto
+* The most important aspect is a shared interest in the project, facilitated by common knowledge of how to interact with our tools and work towards the end goal.
+* Another important part is testing: we need to incrementally test each aspect of our project, before we roll out the whole thing.
+* Documentation is very important, so that we can go back to our code, understand it, and improve it. This can be through comments, review tickets with descriptions of commits, or descriptive commits.
+* Finally, we need to make sure that we get feedback from our intended consumers, and make sure our project still caters to them.
