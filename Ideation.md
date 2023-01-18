@@ -7,6 +7,17 @@ Our Agile Manifesto
 * Documentation is very important, so that we can go back to our code, understand it, and improve it. This can be through comments, review tickets with descriptions of commits, or descriptive commits.
 * Finally, we need to make sure that we get feedback from our intended consumers, and make sure our project still caters to them.
 
+Home:
+
+Gallery:
+
+Inventory:
+
+Search:
+
+Review:
+
+
 
 Color Scheme:
 
