@@ -1,12 +1,6 @@
 Welcome to the breadbops wiki!
 
 
-Our Agile Manifesto
-* The most important aspect is a shared interest in the project, facilitated by common knowledge of how to interact with our tools and work towards the end goal.
-* Another important part is testing: we need to incrementally test each aspect of our project before we roll out the whole thing.
-* Documentation is very important so we can go back to our code, understand it, and improve it. This can be through comments, review tickets with descriptions of commits, or descriptive commits.
-* Finally, we need to ensure that we get feedback from our intended consumers and make sure our project still caters to them.
-
 UML Architecture:
 ![gama frontend architecture](https://user-images.githubusercontent.com/44128572/213375949-64279da2-4f8a-4fb9-a9f7-3150d5b7e0ec.png)
 
@@ -38,3 +32,11 @@ Issue: https://github.com/AD1616/breadbops-frontend/issues/3
 Color Scheme:
 
 <img width="897" alt="image" src="https://user-images.githubusercontent.com/44128572/213369103-f6fb091f-da39-4fa8-8629-4dc15746df14.png">
+<br>
+
+
+Our Agile Manifesto
+* The most important aspect is a shared interest in the project, facilitated by common knowledge of how to interact with our tools and work towards the end goal.
+* Another important part is testing: we need to incrementally test each aspect of our project before we roll out the whole thing.
+* Documentation is very important so we can go back to our code, understand it, and improve it. This can be through comments, review tickets with descriptions of commits, or descriptive commits.
+* Finally, we need to ensure that we get feedback from our intended consumers and make sure our project still caters to them.
