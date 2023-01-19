@@ -28,5 +28,4 @@ Review: https://ad1616.github.io/breadbops-frontend/reviews
 
 Color Scheme:
 
-<img width="903" alt="image" src="https://user-images.githubusercontent.com/44128572/213278358-9f3e5c81-e617-4650-be14-c1eff886bddd.png">
-<br>
+<img width="897" alt="image" src="https://user-images.githubusercontent.com/44128572/213369103-f6fb091f-da39-4fa8-8629-4dc15746df14.png">
