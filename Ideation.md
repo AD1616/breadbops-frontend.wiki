@@ -31,7 +31,7 @@ Issue: https://github.com/AD1616/breadbops-frontend/issues/3
 
 Color Scheme:
 
-<img width="897" alt="image" src="https://user-images.githubusercontent.com/44128572/213369103-f6fb091f-da39-4fa8-8629-4dc15746df14.png">
+<img width="792" alt="image" src="https://user-images.githubusercontent.com/44128572/213518275-0b5d4294-c04f-482c-b6e8-698f3504dd1b.png">
 <br>
 
 
