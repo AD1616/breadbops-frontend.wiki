@@ -8,7 +8,8 @@ Our Agile Manifesto
 * Finally, we need to ensure that we get feedback from our intended consumers and make sure our project still caters to them.
 
 UML Architecture:
-[gama frontend architecture.pdf](https://github.com/AD1616/breadbops-frontend/files/10454239/gama.frontend.architecture.pdf)
+![gama frontend architecture](https://user-images.githubusercontent.com/44128572/213375949-64279da2-4f8a-4fb9-a9f7-3150d5b7e0ec.png)
+
 
 
 Scrumboard: https://github.com/users/AD1616/projects/5
