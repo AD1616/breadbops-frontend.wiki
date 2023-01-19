@@ -15,16 +15,18 @@ Home: https://ad1616.github.io/breadbops-frontend/
 
 
 Gallery: https://ad1616.github.io/breadbops-frontend/gallery
+Issue: https://github.com/AD1616/breadbops-frontend/issues/1
 
 
 Inventory: https://ad1616.github.io/breadbops-frontend/inventory
+Issue: https://github.com/AD1616/breadbops-frontend/issues/2
 
 
 Search: https://ad1616.github.io/breadbops-frontend/search
-
+Issue: https://github.com/AD1616/breadbops-frontend/issues/4
 
 Review: https://ad1616.github.io/breadbops-frontend/reviews
-
+Issue: https://github.com/AD1616/breadbops-frontend/issues/3
 
 Color Scheme:
 
